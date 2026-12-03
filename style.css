@@ -13,9 +13,9 @@ html,body {
 main{
     width: 100%;
     height: 100%;
-    background-color: #fc4626;
+    background-color: #000000;
     display: grid;
-    gap: 5px;
+    gap: 15px;
     padding: 25px;
     grid-template-columns:22% 20% 7% 27% 22%;
     grid-template-rows: 29% 26% 7% 18% 20%;
@@ -29,7 +29,7 @@ main{
 }
 
 .left-top{  
-  background-color: #e6cadf;
+  background-color: rgb(248, 217, 222);
   grid-area: left-top;
   border-radius:10px;
   padding:20px; 
@@ -43,8 +43,6 @@ main{
   color:#000000;
   text-align: center;
   padding-top: 10px;
-  
-
 }
 .left-top-text p{
   font-size: 40px;
@@ -82,7 +80,7 @@ main{
  color:#000000;
 }
 .view-report{
-  background-color: #f8e0e0;
+  background-color: #f7caca;
   width: 30%;
   padding: 8px;
   border-radius: 10px;
@@ -94,7 +92,7 @@ main{
 }
 
 .left-bottom {
-  background-color: #000000;
+  background-color: #292525;
   grid-area: left-bottom;
   border-radius:10px;
   padding:20px;
@@ -381,17 +379,105 @@ main{
 }
 
 .bottom-center2{
-    background-color: #ffdada;
+    background-color: #f5e7e7;
     grid-area: bottom-center2;
     border-radius:10px;
-   
-}   
+   display:flex;
+   justify-content: space-between;
+  padding: 20px 80px 10px 20px;
+  position: relative;
+  overflow: hidden;
+}  
+ 
+.bottom-center2-text h1{
+ font-size:30px;
+ 
+}
+.bottom-center2-text p{
+  font-size:15px;
+  padding-top:10px;
+}
+.bottom-center2-text button{
+  margin-top:20px;
+   padding: 8px;
+   border:none;
+  border-radius:15px;
+  background-color:#000000;
+  color: #fff;;
+  width:120px;
+  font-size:12px;
+}
+.bottom-center2-image{
+ height:200px;
+  width:250px;
+  border-radius:50%;
+  position: absolute;
+  background-color:rgb(245, 202, 210);
+  right:-15%;
+  bottom:-20%;
+} 
+.bottom-center2-image img{
+  width:130px;
+  height:130px;
+  position: absolute;
+  right:60%;
+}
+ 
+
 .right-top{
-    background-color: #e9a6a6;
+    background-color: #fff6f6;
     grid-area: right-top;
     border-radius:10px;
-    
+    padding:20px;
 }
+.right-top-text{
+  font-size:13px;
+
+}
+.right-top-images{
+ display: flex;
+  padding: 20px 0px 50px 0px;
+}
+.right-top-images img{
+  width:50px;
+  height:50px;
+  border-radius: 50px;
+  margin-right: -10px;
+  object-fit: cover;
+  border:1px solid #fff;
+}
+.right-top hr{
+ border-color: #fff8f867;
+}
+.right-top-text-2 p{
+  font-size:20px;
+  font-weight:600;
+   padding-top:20px;
+}
+.right-top-text-2 h1{
+  font-size:80px;
+  padding-top:20px;
+}
+.right-top-flex{
+  display: flex;
+  justify-content: space-between;
+  padding-top:30px;
+}
+.right-top-text-3 h1{
+  font-size:25px;
+  color: rgb(248, 61, 92);
+}
+.right-top-text-3 p{
+  font-size:13px;
+  padding-top:10px;
+}
+.right-top-flex .ri-user-add-line{
+  font-size:40px;
+  background-color:rgb(252, 208, 215);
+  padding:20px;
+  border-radius:15px;
+}
+
 .right-bottom{
     background-color: #ffffff;
     grid-area: right-bottom;
@@ -414,7 +500,7 @@ main{
   justify-content:center;
 }
 .right-bottom-more p{
-  background-color:#ffb9c4;
+  background-color:#ffdbe0;
   width:170px;
   padding:10px;
   border-radius:20px;
